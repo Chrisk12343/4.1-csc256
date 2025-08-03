@@ -1,0 +1,50 @@
+form{
+max-width: 500px;
+border: 5px dashed rgb(255, 4, 0);
+border-radius: 10px;
+padding: 10px;
+background-color: aqua;
+/* this does the form*/
+/*i gave it a dashed border, backround color, and added some padding*/
+
+}
+#divoutput{
+display: none;
+color: red
+}
+/*mess with the div output so it doesnt display til the end
+also the text color is set to red*/
+label,input{
+display: block;
+padding: 5px;
+/*mess with inputs and makes them look nice*/
+}
+label,input[type = "submit"] {
+    margin: 5px;
+}
+/*adds more margin*/
+body{
+    background-color: rgb(8, 8, 8);
+}
+/*backround color set to black*/
+h1{
+color: white;
+font-style: italic;
+}
+/*mess with the h1, color set to white and font style is italic*/
+h2{
+color: white;
+font-style:oblique
+}
+/*messes with the h2, color is white and font style set to oblique*/
+#button{
+    color: rgb(241, 8, 8);
+    /*color set to red*/
+    border-radius: 10px;
+    /*border radius 10px*/
+  margin: 10px;
+  /*margin 10px*/
+    background-color: black;
+    /*backround color black*/
+    
+}

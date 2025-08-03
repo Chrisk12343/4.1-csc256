@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Video Game Character</title>
+      <link rel="stylesheet" href="Character.css">
+      <!--links css file to html-->
+</head>
+<body>
+    <header>
+        <h1>Video Game Character </h1>
+        <!--this goes at the top of the page-->
+    </header>
+    <main>
+<section>
+    <h2>Enter Character Information</h2>
+   <!--goes by the textboxes--> 
+<form name="frmcharacter" id="frmcharacter" method="post" action="#"
+onsubmit="return Characterinfo();">
+<!--character name-->
+<label for="txtname">Character Name</label>
+<input type="text" id="txtname" name="txtname" placeholder="Ace">
+<!--characters weapon-->
+<label for="txtweapon">Weapon</label>
+<input type="text" id="txtweapon" name="txtweapon" placeholder="Ak-12">
+<!--character role-->
+<label for="txtrole">Role</label>
+<input type="text" id="txtrole" name="txtrole" placeholder="HardBreach">
+<!--characters weight-->
+<label for="txtweight">Weight</label>
+<input type="text" id="txtweight" name="txtweight" placeholder="156 pounds">
+<!--submit button-->
+<input type="submit" value="Submit Information" id="button">
+</form>
+<div id="divoutput">
+    <!--div output-->
+    <h2>Character Info</h2>
+    <!--for the div-->
+    <div id="divcharacterinfo"
+    </div>
+</div>
+</section>
+    </main>
+    <script src="characterjava.js">
+        //links java script with html
+    </script>
+</body>
+</html>
